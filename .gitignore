@@ -1,0 +1,48 @@
+# Protected data
+data/
+code/data/
+
+*.sav
+*.zsav
+*.por
+*.dta
+*.sas7bdat
+*.xlsx
+*.xls
+
+# Derived data files are generated locally.
+*.rds
+*.RData
+*.RDataTmp
+*.parquet
+*.csv
+*.tsv
+
+# Analysis outputs and intermediate artifacts stay local.
+output/
+results/
+intermediate_results/
+processed_data/
+representative_sets/
+figures/
+tables/
+qc/
+qc_reports/
+logs/
+*.log
+*.log.gz
+*.out
+*.err
+n_folds.txt
+.Renviron
+.env
+
+# Rendered reports
+*.docx
+*.html
+*.pdf
+*.png
+
+.Rhistory
+.Rproj.user/
+.DS_Store
